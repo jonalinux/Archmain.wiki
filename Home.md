@@ -29,5 +29,11 @@ It is possible to install All updates via the _Install_ button, or only packages
 ### Refresh Data
 Show if the Delay function is on or not and how the script will refresh the gui, then check for updates again.
 
+## Install
+
+- git clone https://github.com/JonathanSanfilippo/Archmain.git
+- cd Archmain-main
+- chmod +x ./install.sh
+- ./install.sh
 
 
