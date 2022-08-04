@@ -6,17 +6,17 @@ Lo script scritto nella shell si avvia all'accensione del sistema tramite la fun
 
 ## Dipendenze
 
-* sviluppo di base
-* idiota
+* base-devel
+* git
 * wget
-* tc
-* Pikaur
-* libnotificare
+* tk
+* pikaur
+* libnotify
 * pacman-contrib
 
 ## GUI
 
-! [] (https://user-images.githubusercontent.com/103053714/182951115-81997e42-f4f3-4ce0-87b6-fa2fcacba036.png)
+![](https://user
 
 ### Aggiorna elenco
 L'area dell'elenco in cui vengono caricate le informazioni relative agli aggiornamenti disponibili.
