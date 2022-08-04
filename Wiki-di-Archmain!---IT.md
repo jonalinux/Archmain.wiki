@@ -1,0 +1,37 @@
+# Wiki di Archmain!
+
+** Archmain ** è uno script di notifica di aggiornamento per la distribuzione ** Arch Linux **, che consente di installare sia i pacchetti Arch che i pacchetti ** AUR **.
+
+Lo script scritto nella shell si avvia all'accensione del sistema tramite la funzione di autostart, con un consumo inferiore a 600kb di memoria ram, rimane in loop, controllando gli aggiornamenti ogni 60 secondi. Lo script scrive tutte le informazioni necessarie necessarie alla GUI e invia eventuali notifiche tramite libnotify per segnalare vari aggiornamenti.
+
+## Dipendenze
+
+* sviluppo di base
+* idiota
+* wget
+* tc
+* Pikaur
+* libnotificare
+* pacman-contrib
+
+## GUI
+
+! [] (https://user-images.githubusercontent.com/103053714/182951115-81997e42-f4f3-4ce0-87b6-fa2fcacba036.png)
+
+### Aggiorna elenco
+L'area dell'elenco in cui vengono caricate le informazioni relative agli aggiornamenti disponibili.
+### Informazioni sul sistema
+informazioni su alcuni dati di sistema come la versione corrente del kernel, il numero di pacchetti installati, la memoria RAM in uso, lo spazio su disco in uso, la quantità di cache, la presenza di pacchetti orfani, ecc.
+### Impostazioni
+Alcune impostazioni come l'opzione Ritardo: è possibile impostare un ritardo in minuti per la verifica degli aggiornamenti e la notifica, il valore standard è 60 minuti.
+### Pulsanti Installa
+È possibile installare tutti gli aggiornamenti tramite il pulsante _Installa_ o solo i pacchetti tramite Pacman senza AUR tramite il pulsante _Solo Pacman_.
+### Aggiorna i dati
+Mostra se la funzione Ritardo è attiva o meno e come lo script aggiornerà la GUI, quindi controlla di nuovo gli aggiornamenti.
+
+## Installa
+
+- git clone https://github.com/JonathanSanfilippo/Archmain.git
+- cd Archmain-main
+- chmod + x ./install.sh
+- ./install.sh
