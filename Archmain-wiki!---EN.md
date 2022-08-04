@@ -1,4 +1,4 @@
-# Archmain wiki!
+# Archmain wiki! ![](https://github.com/SlavkoPekaric/Country-Flags-Responsive-CSS-Sprite/blob/master/img/separate/uk.png?raw=true)
 
 **Archmain** is an update notification script for the **Arch Linux** distro, which allows you to install both Arch packages and **AUR** packages.
 
