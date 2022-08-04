@@ -3,7 +3,7 @@
 
 ** Archmain ** è uno script di notifica di aggiornamento per la distribuzione ** Arch Linux **, che consente di installare sia i pacchetti Arch che i pacchetti ** AUR **.
 
-Lo script scritto nella shell si avvia all'accensione del sistema tramite la funzione di autostart, con un consumo inferiore a 600kb di memoria ram, rimane in loop, controllando gli aggiornamenti ogni 60 secondi. Lo script scrive tutte le informazioni necessarie necessarie alla GUI e invia eventuali notifiche tramite libnotify per segnalare vari aggiornamenti.
+Lo script scritto nella shell si avvia all'accensione del sistema tramite la funzione di autostart, con un consumo inferiore a 600kb di memoria ram, rimane in loop, controllando gli aggiornamenti ogni 60 secondi. Lo script scrive tutte le informazioni necessarie alla GUI e invia eventuali notifiche tramite libnotify per segnalare vari aggiornamenti.
 
 ## Dipendenze
 
