@@ -7,6 +7,7 @@ Lo script scritto nella shell si avvia all'accensione del sistema tramite la fun
 
 ![Screenshot from 2022-08-05 16-29-07](https://user-images.githubusercontent.com/103053714/183110725-88c4e183-3760-40f2-a864-294324a5de3a.png)
 
+![Screenshot from 2022-08-05 16-33-34](https://user-images.githubusercontent.com/103053714/183111680-45f16c2e-4753-4d7b-b065-5f5c980dec68.png)
 
 
 
