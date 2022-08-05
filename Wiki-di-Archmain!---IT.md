@@ -50,6 +50,9 @@ E' possibile gestire la manutenzione del sistema Arch Linux attraverso la pulizi
 ### Installazione del pacchetto
 E' possibile installare sia i pacchetti AUR che Pacman digitando nel form di ricerca il nome esatto del pacchetto esistente ad esempio "google-chrome"
 
+![Screenshot from 2022-08-05 16-18-53](https://user-images.githubusercontent.com/103053714/183108717-c08df93e-b73f-432e-8569-f27efdb11c72.png)
+
+
 ## Installa
 
 - git clone https://github.com/JonathanSanfilippo/Archmain.git
