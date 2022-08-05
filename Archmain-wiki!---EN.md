@@ -16,7 +16,8 @@ The script written in the shell starts up when the system is switched on using t
 
 ## GUI
 
-![Screenshot from 2022-08-05 13-08-10](https://user-images.githubusercontent.com/103053714/183074342-c30bd890-ddc1-4aa5-b87d-f4e21d9873f8.png)
+![Screenshot from 2022-08-05 13-09-20](https://user-images.githubusercontent.com/103053714/183074540-93db819a-6454-45b7-9dca-68276508efe4.png)
+
 
 
 ### Update list
@@ -29,6 +30,8 @@ Some settings such as the Delay option: it is possible to set a delay in minutes
 It is possible to install All updates via the _Install_ button, or only packages via Pacman without AUR via the _Pacman only_ button.
 ### Refresh Data
 Show if the Delay function is on or not and how the script will refresh the gui, then check for updates again.
+### Clear Buttons
+It is possible to manage the maintenance of the Arch Linux system by cleaning Cache and orphaned Packages.
 
 ## Install
 
