@@ -47,6 +47,8 @@ Alcune impostazioni come l'opzione Ritardo: è possibile impostare un ritardo in
 Mostra se la funzione Ritardo è attiva o meno e come lo script aggiornerà la GUI, quindi controlla di nuovo gli aggiornamenti.
 ### Pulsanti Pulizia
 E' possibile gestire la manutenzione del sistema Arch Linux attraverso la pulizia di Cache e Pacchetti orfani.
+### Installazione del pacchetto
+E' possibile installare sia i pacchetti AUR che Pacman digitando nel form di ricerca il nome esatto del pacchetto esistente ad esempio "google-chrome"
 
 ## Installa
 
