@@ -38,7 +38,8 @@ Archmain is compatible with the following terminals:
 
 ## GUI
 
-![Screenshot from 2022-08-05 13-09-20](https://user-images.githubusercontent.com/103053714/183074540-93db819a-6454-45b7-9dca-68276508efe4.png)
+![Screenshot from 2022-08-05 21-56-27](https://user-images.githubusercontent.com/103053714/183174783-4de8451c-eb13-49ef-a78c-5a97136e73a1.png)
+
 
 
 
