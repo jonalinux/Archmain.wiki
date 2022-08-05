@@ -17,7 +17,7 @@ Lo script scritto nella shell si avvia all'accensione del sistema tramite la fun
 
 ## GUI
 
-![](https://user-images.githubusercontent.com/103053714/182951115-81997e42-f4f3-4ce0-87b6-fa2fcacba036.png)
+![Screenshot from 2022-08-05 13-09-20](https://user-images.githubusercontent.com/103053714/183074540-93db819a-6454-45b7-9dca-68276508efe4.png)
 
 ### Aggiorna elenco
 L'area dell'elenco in cui vengono caricate le informazioni relative agli aggiornamenti disponibili.
