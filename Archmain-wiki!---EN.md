@@ -6,6 +6,8 @@ The script written in the shell starts up when the system is switched on using t
 
 ![Screenshot from 2022-08-05 16-29-07](https://user-images.githubusercontent.com/103053714/183110874-b477ad5e-bc9a-4087-904f-4a3b0846cd02.png)
 
+![Screenshot from 2022-08-05 16-33-34](https://user-images.githubusercontent.com/103053714/183111379-e790dd7d-af19-4e3d-a900-8f63f6b1e103.png)
+
 
 
 ## Compatible terminals
