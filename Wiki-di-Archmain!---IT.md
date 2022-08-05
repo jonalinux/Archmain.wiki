@@ -5,6 +5,22 @@
 
 Lo script scritto nella shell si avvia all'accensione del sistema tramite la funzione di autostart, con un consumo inferiore a 600kb di memoria ram, rimane in loop, controllando gli aggiornamenti ogni 60 secondi. Lo script scrive tutte le informazioni necessarie alla GUI e invia eventuali notifiche tramite libnotify per segnalare vari aggiornamenti.
 
+## Terminali compatibili
+Archmain e' compatibile con i seguenti terminali:
+
+* T1="gnome-terminal"
+* T2="konsole"
+* T3="xfce4-terminal"
+* T4="kgx"
+* T5="lxterminal"
+* T6="alacritty"
+* T7="mate-terminal"
+* T8="deepin-terminal"
+* T9="qterminal"
+* T10="terminator"
+* T11="tilix"
+* T12="xterm"
+
 ## Dipendenze
 
 * base-devel
