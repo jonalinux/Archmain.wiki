@@ -16,7 +16,8 @@ The script written in the shell starts up when the system is switched on using t
 
 ## GUI
 
-![](https://user-images.githubusercontent.com/103053714/182951115-81997e42-f4f3-4ce0-87b6-fa2fcacba036.png)
+![Screenshot from 2022-08-05 13-08-10](https://user-images.githubusercontent.com/103053714/183074342-c30bd890-ddc1-4aa5-b87d-f4e21d9873f8.png)
+
 
 ### Update list
 The area of the list where information regarding the available updates is loaded.
