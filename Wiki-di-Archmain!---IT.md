@@ -40,7 +40,8 @@ Archmain e' compatibile con i seguenti terminali:
 
 ## GUI
 
-![Screenshot from 2022-08-05 13-09-20](https://user-images.githubusercontent.com/103053714/183074540-93db819a-6454-45b7-9dca-68276508efe4.png)
+![Screenshot from 2022-08-05 21-56-27](https://user-images.githubusercontent.com/103053714/183173408-93a3c5ad-f00e-42b4-8b58-c5d435f5af2a.png)
+
 
 ### Aggiorna elenco
 L'area dell'elenco in cui vengono caricate le informazioni relative agli aggiornamenti disponibili.
