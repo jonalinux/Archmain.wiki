@@ -48,6 +48,10 @@ It is possible to install All updates via the _Install_ button, or only packages
 Show if the Delay function is on or not and how the script will refresh the gui, then check for updates again.
 ### Clear Buttons
 It is possible to manage the maintenance of the Arch Linux system by cleaning Cache and orphaned Packages.
+
+![Screenshot from 2022-08-05 16-25-48](https://user-images.githubusercontent.com/103053714/183109859-ec5e3560-947b-479d-b5ec-95e09d5d1cb5.png)
+
+
 ### Package Installation
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome"
 
