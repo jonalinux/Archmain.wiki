@@ -38,7 +38,7 @@ Archmain is compatible with the following terminals:
 ## GUI
 
 
-### Update list
+### Updates list
 The area of the list where information regarding the available updates is loaded.
 
 ### System Info
