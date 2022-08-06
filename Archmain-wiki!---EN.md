@@ -38,14 +38,19 @@ Archmain is compatible with the following terminals:
 
 ### Update list
 The area of the list where information regarding the available updates is loaded.
+
 ### System Info
 information on some system data such as the current kernel version, the number of packages installed, the RAM memory in use, the disk space in use, the amount of cache, the presence of orphaned packages, etc.
+
 ### Settings
 Some settings such as the Delay option: it is possible to set a delay in minutes for checking for updates and notifying them, the standard value is 60 minutes.
+
 ### Buttons Install
-It is possible to install All updates via the _Install_ button, or only packages via Pacman without AUR via the _Pacman only_ button.
-### Next Check
-Show if the Delay function is on or not and how the script will refresh the gui, then check for updates again.
+It is possible to install All updates via the Install button, or only packages via Pacman without AUR via the Exclude AUR button.
+
+### Mirrorlist
+
+
 ### Clear Buttons
 It is possible to manage the maintenance of the Arch Linux system by cleaning Cache and orphaned Packages.
 
