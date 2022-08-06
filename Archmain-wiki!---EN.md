@@ -51,15 +51,14 @@ It is possible to install All updates via the Install button, or only packages v
 ### Mirrorlist
 it is possible to update the list of mirrors through the mirrorlist button.
 
-### check now
+### Check now
 it is possible to manually check for new updates through the check now button.
-### rollback
+
+### Rollback
 It is possible to rollback every single package by typing the name in the rollback form, the list of possible choices between local and official ones will be loaded from the Arch Linux archive server.
 
 ### Clear Buttons
 It is possible to manage the maintenance of the Arch Linux system by cleaning Cache and orphaned Packages.
-
-![Screenshot from 2022-08-05 16-25-48](https://user-images.githubusercontent.com/103053714/183109859-ec5e3560-947b-479d-b5ec-95e09d5d1cb5.png)
 
 
 ### Package Installation
