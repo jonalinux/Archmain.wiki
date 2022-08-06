@@ -32,6 +32,7 @@ Archmain is compatible with the following terminals:
 * pikaur
 * libnotify
 * pacman-contrib
+* downgrade
 
 ## GUI
 
