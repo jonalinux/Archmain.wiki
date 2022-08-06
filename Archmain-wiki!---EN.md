@@ -3,6 +3,7 @@
 **Archmain** is a maintenance script for the **Arch Linux** system. Which allows you to install both official packages and **AUR** packages, update all packages, also update the mirrorlist and rollback corrupted packages.
 
 The Gui written in python shows a convenient dashboard for the user, where to check the system status.
+The automatic check at system start is every 15 min.
 
 ![Screenshot from 2022-08-06 22-49-47](https://user-images.githubusercontent.com/103053714/183267534-9f6d2946-fd94-408b-b531-acbb4cd91a4e.png)
 
