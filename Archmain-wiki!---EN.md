@@ -53,6 +53,8 @@ it is possible to update the list of mirrors through the mirrorlist button.
 
 ### check now
 it is possible to manually check for new updates through the check now button.
+### rollback
+It is possible to rollback every single package by typing the name in the rollback form, the list of possible choices between local and official ones will be loaded from the Arch Linux archive server.
 
 ### Clear Buttons
 It is possible to manage the maintenance of the Arch Linux system by cleaning Cache and orphaned Packages.
