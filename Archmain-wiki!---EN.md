@@ -75,7 +75,8 @@ It is possible to manage the maintenance of the Arch Linux system by cleaning Ca
 ### Package Installation
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome"
 
-![Screenshot from 2022-08-05 16-18-53](https://user-images.githubusercontent.com/103053714/183108522-1334d9e3-da29-4444-96ff-c425f77e5605.png)
+![Screenshot from 2022-08-06 23-30-09](https://user-images.githubusercontent.com/103053714/183267894-a50fc630-0440-4e12-8198-5e93b4985629.png)
+
 
 
 ## Install
