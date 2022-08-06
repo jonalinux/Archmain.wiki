@@ -51,6 +51,10 @@ It is possible to install All updates via the Install button, or only packages v
 ### Mirrorlist
 it is possible to update the list of mirrors through the mirrorlist button.
 
+![Screenshot from 2022-08-06 23-19-57](https://user-images.githubusercontent.com/103053714/183267704-c9004b26-8ee0-4acb-a76a-a45c62cbe360.png)
+
+
+
 ### Check now
 it is possible to manually check for new updates through the check now button.
 
