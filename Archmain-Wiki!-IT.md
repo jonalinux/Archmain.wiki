@@ -1,0 +1,87 @@
+# Wiki di Archmain! ![](https://github.com/SlavkoPekaric/Country-Flags-Responsive-CSS-Sprite/blob/master/img/separate/uk.png?raw=true)
+
+**Archmain** è uno script di manutenzione per il sistema **Arch Linux**. Ciò ti consente di installare sia i pacchetti ufficiali che i pacchetti **AUR**, aggiornare tutti i pacchetti, aggiornare anche l'elenco dei mirror e ripristinare i pacchetti danneggiati.
+
+La Gui scritta in Python mostra una comoda dashboard per l'utente, dove controllare lo stato del sistema.
+Il controllo automatico all'avvio del sistema è ogni 15 min.
+
+![Schermata del 2022-08-06 22-49-47](https://user-images.githubusercontent.com/103053714/183267534-9f6d2946-fd94-408b-b531-acbb4cd91a4e.png)
+
+
+## Terminali compatibili
+Archmain è compatibile con i seguenti terminali:
+
+* T1 = "gnome-terminal"
+* T2 = "konsole"
+* T3 = "xfce4-terminal"
+* T4 = "kgx"
+* T5 = "lxterminal"
+* T6 = "alacritty"
+* T7 = "mate-terminal"
+* T8 = "deepin-terminal"
+* T9 = "qterminal"
+* T10 = "terminator"
+* T11 = "tilix"
+* T12 = "xterm"
+
+## Dipendenze
+
+* sviluppo di base
+* idiota
+* wget
+* tc
+* Pikaur
+* libnotificare
+* pacman-contrib
+* downgrade
+
+## GUI
+
+
+### Lista degli Aggiornamenti - Console
+L'area dell'elenco in cui vengono caricate le informazioni relative agli aggiornamenti disponibili.
+
+### Informazioni sul sistema
+informazioni su alcuni dati di sistema come la versione corrente del kernel, il numero di pacchetti installati, la memoria RAM in uso, lo spazio su disco in uso, la quantità di cache, la presenza di pacchetti orfani, ecc.
+
+### Impostazioni
+Alcune impostazioni come l'opzione Ritardo: è possibile impostare un ritardo in minuti per la verifica degli aggiornamenti e la notifica, il valore standard è 60 minuti.
+
+### Pulsanti Installa
+È possibile installare Tutti gli aggiornamenti tramite il pulsante Installa o solo i pacchetti tramite Pacman senza AUR tramite il pulsante Escludi AUR.
+
+### Mirrorlist
+è possibile aggiornare la lista dei mirror tramite il pulsante mirrorlist.
+
+![Schermata del 2022-08-06 23-19-57](https://user-images.githubusercontent.com/103053714/183267704-c9004b26-8ee0-4acb-a76a-a45c62cbe360.png)
+
+
+
+### Check now
+è possibile verificare manualmente la presenza di nuovi aggiornamenti tramite il pulsante verifica ora.
+
+### Rollback
+E' possibile effettuare il rollback di ogni singolo pacchetto digitando il nome nel form di rollback, l'elenco delle possibili scelte tra quelli locali e ufficiali verrà caricato dal server archivio di Arch Linux.
+
+![Schermata del 2022-08-06 23-18-44](https://user-images.githubusercontent.com/103053714/183267685-393d9f2d-a5b1-41bb-b36a-15f80c256af3.png)
+
+
+
+
+### Cancella pulsanti
+È possibile gestire la manutenzione del sistema Arch Linux pulendo Cache e Pacchetti orfani.
+
+
+### Installazione del pacchetto
+E' possibile installare sia i pacchetti AUR che Pacman digitando nel form di ricerca il nome esatto del pacchetto esistente ad esempio "google-chrome"
+
+![Schermata del 2022-08-06 23-30-09](https://user-images.githubusercontent.com/103053714/183267894-a50fc630-0440-4e12-8198-5e93b4985629.png)
+
+
+
+## Installa
+
+- git clone https://github.com/JonathanSanfilippo/Archmain.git
+- cd Archmain-main
+- chmod +x ./install.sh
+- ./install.sh
