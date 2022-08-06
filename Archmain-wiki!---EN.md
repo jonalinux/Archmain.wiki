@@ -49,7 +49,10 @@ Some settings such as the Delay option: it is possible to set a delay in minutes
 It is possible to install All updates via the Install button, or only packages via Pacman without AUR via the Exclude AUR button.
 
 ### Mirrorlist
+it is possible to update the list of mirrors through the mirrorlist button.
 
+### check now
+it is possible to manually check for new updates through the check now button.
 
 ### Clear Buttons
 It is possible to manage the maintenance of the Arch Linux system by cleaning Cache and orphaned Packages.
