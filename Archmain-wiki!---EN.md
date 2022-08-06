@@ -6,10 +6,6 @@ The script written in the shell starts up when the system is switched on using t
 
 ![Screenshot from 2022-08-05 16-29-07](https://user-images.githubusercontent.com/103053714/183110874-b477ad5e-bc9a-4087-904f-4a3b0846cd02.png)
 
-![Screenshot from 2022-08-05 22-07-56](https://user-images.githubusercontent.com/103053714/183184901-b073fb0e-4dc8-47df-a460-67355cfebd93.png)
-
-
-
 
 ## Compatible terminals
 Archmain is compatible with the following terminals:
