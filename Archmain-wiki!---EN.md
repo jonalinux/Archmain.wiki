@@ -4,7 +4,7 @@
 
 The Gui written in python shows a convenient dashboard for the user, where to check the system status.
 
-![Screenshot from 2022-08-05 16-29-07](https://user-images.githubusercontent.com/103053714/183110874-b477ad5e-bc9a-4087-904f-4a3b0846cd02.png)
+![Screenshot from 2022-08-06 22-49-47](https://user-images.githubusercontent.com/103053714/183267534-9f6d2946-fd94-408b-b531-acbb4cd91a4e.png)
 
 
 ## Compatible terminals
