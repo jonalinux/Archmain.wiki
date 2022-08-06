@@ -1,4 +1,4 @@
-# Archmain wiki! ![](https://github.com/SlavkoPekaric/Country-Flags-Responsive-CSS-Sprite/blob/master/img/separate/uk.png?raw=true)
+# Archmain Wiki! ![](https://github.com/SlavkoPekaric/Country-Flags-Responsive-CSS-Sprite/blob/master/img/separate/uk.png?raw=true)
 
 **Archmain** is a maintenance script for the **Arch Linux** system. Which allows you to install both official packages and **AUR** packages, update all packages, also update the mirrorlist and rollback corrupted packages.
 
