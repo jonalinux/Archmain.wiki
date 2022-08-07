@@ -71,7 +71,8 @@ E' possibile effettuare il rollback di ogni singolo pacchetto digitando il nome 
 
 ![Schermata del 2022-08-06 23-18-44](https://user-images.githubusercontent.com/103053714/183267685-393d9f2d-a5b1-41bb-b36a-15f80c256af3.png)
 
-
+last update
+ogni volta che viene eseguito un aggiornamento viene scritto un log con gli ultimi aggiornamenti eseguiti.
 
 
 ### Cancella pulsanti
