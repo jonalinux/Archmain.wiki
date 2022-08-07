@@ -40,8 +40,8 @@ Archmain is compatible with the following terminals:
 ## GUI
 
 
-### Updates list
-The area of the list where information regarding the available updates is loaded.
+### Graphics console
+The area of the list where information about available updates is loaded, other miscellaneous status information is also provided. The console area is only for reading output, therefore it is not possible to interact in writing.
 
 ### System Info
 information on some system data such as the current kernel version, the number of packages installed, the RAM memory in use, the disk space in use, the amount of cache, the presence of orphaned packages, etc.
