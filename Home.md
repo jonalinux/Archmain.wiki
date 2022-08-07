@@ -72,7 +72,8 @@ It is possible to rollback every single package by typing the name in the rollba
 
 ![Screenshot from 2022-08-06 23-18-44](https://user-images.githubusercontent.com/103053714/183267685-393d9f2d-a5b1-41bb-b36a-15f80c256af3.png)
 
-
+### last update
+each time an update is performed, a log is written with the latest updates performed.
 
 
 ### Clear Buttons
