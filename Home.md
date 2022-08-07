@@ -7,7 +7,8 @@
 The Gui written in python shows a convenient dashboard for the user, where to check the system status.
 The automatic check at system start is every 15 min.
 
-![Screenshot from 2022-08-06 22-49-47](https://user-images.githubusercontent.com/103053714/183267534-9f6d2946-fd94-408b-b531-acbb4cd91a4e.png)
+![Screenshot from 2022-08-07 16-52-24](https://user-images.githubusercontent.com/103053714/183299547-5f618a66-9f8f-40ee-839e-f3d2ecdda0f6.png)
+
 
 
 ## Compatible terminals
