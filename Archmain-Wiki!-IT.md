@@ -38,8 +38,8 @@ Archmain è compatibile con i seguenti terminali:
 ## GUI
 
 
-### Lista degli Aggiornamenti - Console
-L'area dell'elenco in cui vengono caricate le informazioni relative agli aggiornamenti disponibili.
+### Console grafica
+L'area dell'elenco in cui vengono caricate le informazioni relative agli aggiornamenti disponibili, vengono anche fornite altre informazioni di stato varie. L'area della console e' solo in uscita quindi di lettura, non e' dunque possibile interagire in scrittura.
 
 ### Informazioni sul sistema
 informazioni su alcuni dati di sistema come la versione corrente del kernel, il numero di pacchetti installati, la memoria RAM in uso, lo spazio su disco in uso, la quantità di cache, la presenza di pacchetti orfani, ecc.
