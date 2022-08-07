@@ -89,3 +89,8 @@ It is possible to install both AUR and Pacman packages by typing in the search f
 - ./install.sh
 
 
+## Uninstall
+-chmod +x ./uninstall
+./uninstall
+
+
