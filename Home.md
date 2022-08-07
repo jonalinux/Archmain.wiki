@@ -39,6 +39,7 @@ Archmain is compatible with the following terminals:
 * libnotify
 * pacman-contrib
 * downgrade
+* reflector
 
 ## GUI
 
