@@ -85,3 +85,7 @@ E' possibile installare sia i pacchetti AUR che Pacman digitando nel form di ric
 - cd Archmain-main
 - chmod +x ./install.sh
 - ./install.sh
+
+## Disinstalla
+- chmod +x ./uninstall
+- ./uninstall
