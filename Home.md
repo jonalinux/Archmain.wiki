@@ -90,7 +90,7 @@ It is possible to install both AUR and Pacman packages by typing in the search f
 
 
 ## Uninstall
--chmod +x ./uninstall
-./uninstall
+- chmod +x ./uninstall
+- ./uninstall
 
 
