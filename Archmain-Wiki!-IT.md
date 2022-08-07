@@ -58,6 +58,9 @@ Alcune impostazioni come l'opzione Ritardo: è possibile impostare un ritardo in
 
 ![Schermata del 2022-08-06 23-19-57](https://user-images.githubusercontent.com/103053714/183267704-c9004b26-8ee0-4acb-a76a-a45c62cbe360.png)
 
+### Reflector
+Aggiorna l'elenco degli specchi utilizzando l'opzione riflettore inserendo il paese nell'apposito campo.
+Selezionare i mirror HTTP/HTTPS sincronizzati nelle ultime 12 ore e localizzati in base al Paese scelto e sovrascrivere il file /etc/pacman.d/mirrorlist con i risultati.
 
 
 ### Check now
