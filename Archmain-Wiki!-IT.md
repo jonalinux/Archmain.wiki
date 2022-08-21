@@ -5,7 +5,8 @@
 La Gui scritta in Python mostra una comoda dashboard per l'utente, dove controllare lo stato del sistema.
 Il controllo automatico all'avvio del sistema è ogni 15 min.
 
-![Screenshot from 2022-08-07 22-11-18](https://user-images.githubusercontent.com/103053714/183311202-8d9231d8-887c-42a7-9616-57d0f8219a81.png)
+![Screenshot from 2022-08-21 12-45-07](https://user-images.githubusercontent.com/103053714/185791906-bd1fd241-946c-424f-bfca-928edbf2da6d.png)
+
 
 
 
