@@ -30,15 +30,15 @@ Archmain è compatibile con i seguenti terminali:
 
 ## Dipendenze
 
-* sviluppo di base
-* idiota
+* base-devel
+* git
 * wget
-* tc
-* Pikaur
-* libnotificare
+* tk
+* pikaur
+* libnotify
 * pacman-contrib
 * downgrade
-*reflector
+* reflector
 
 ## GUI
 
