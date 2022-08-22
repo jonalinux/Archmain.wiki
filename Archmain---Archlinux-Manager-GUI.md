@@ -1,4 +1,4 @@
-# Welcome to the Archmain wiki! ![](https://github.com/SlavkoPekaric/Country-Flags-Responsive-CSS-Sprite/blob/master/img/separate/uk.png?raw=true)
+
 ![repository-open-graph-template](https://user-images.githubusercontent.com/103053714/185956158-451c12a6-2fcd-4e18-aec5-3b6fc7be4c5b.png)
 
 
