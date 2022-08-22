@@ -1,6 +1,7 @@
 # Welcome to the Archmain wiki! ![](https://github.com/SlavkoPekaric/Country-Flags-Responsive-CSS-Sprite/blob/master/img/separate/uk.png?raw=true)
+![repository-open-graph-template](https://user-images.githubusercontent.com/103053714/185956158-451c12a6-2fcd-4e18-aec5-3b6fc7be4c5b.png)
 
-![cover_fb](https://user-images.githubusercontent.com/103053714/183268081-fe3e009c-6df2-4f32-b665-8eb74692730e.png)
+
 
 **Archmain** - **Archlinux Manager GUI** is an update notification script for the Arch Linux distribution, which allows you to install both Arch packages and AUR packages, and to manage important system settings.
 
