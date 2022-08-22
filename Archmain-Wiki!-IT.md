@@ -1,6 +1,6 @@
 # Wiki di Archmain! ![](https://github.com/SlavkoPekaric/Country-Flags-Responsive-CSS-Sprite/blob/master/img/separate/it.png?raw=true)
 
-**Archmain** è uno script di manutenzione per il sistema **Arch Linux**. Ciò ti consente di installare sia i pacchetti ufficiali che i pacchetti **AUR**, aggiornare tutti i pacchetti, aggiornare anche l'elenco dei mirror e ripristinare i pacchetti danneggiati.
+**Archmain - Archlinux Manager GUI** è uno script di notifica di aggiornamento per la distribuzione Arch Linux, che consente di installare sia i pacchetti Arch che i pacchetti AUR, e di gestire impostazioni importanti di sistema.
 
 La Gui scritta in Python mostra una comoda dashboard per l'utente, dove controllare lo stato del sistema.
 Il controllo automatico all'avvio del sistema è ogni 60 min.
