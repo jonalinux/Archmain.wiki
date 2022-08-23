@@ -8,7 +8,7 @@
 The Gui written in python shows a convenient dashboard for the user, where to check the system status.
 The automatic check at system start is every 60 min.
 
-![Screenshot from 2022-08-21 12-45-07](https://user-images.githubusercontent.com/103053714/185791886-816153b1-2e24-464f-b534-282ca76e2e51.png)
+
 
 
 
@@ -63,7 +63,6 @@ It is possible to install All updates via the Install button, or only packages v
 ### Mirrorlist
 it is possible to update the list of mirrors through the mirrorlist button.
 
-![Screenshot from 2022-08-06 23-19-57](https://user-images.githubusercontent.com/103053714/183267704-c9004b26-8ee0-4acb-a76a-a45c62cbe360.png)
 
 ### Reflector
 Update the list of mirrors using the reflector option by entering the country in the appropriate field. Select the HTTP / HTTPS mirrors synchronized in the last 12 hours and located according to the chosen country and overwrite the /etc/pacman.d/mirrorlist file with the results.
@@ -75,7 +74,6 @@ it is possible to manually check for new updates through the check now button.
 ### Rollback
 It is possible to rollback every single package by typing the name in the rollback form, the list of possible choices between local and official ones will be loaded from the Arch Linux archive server.
 
-![Screenshot from 2022-08-06 23-18-44](https://user-images.githubusercontent.com/103053714/183267685-393d9f2d-a5b1-41bb-b36a-15f80c256af3.png)
 
 ### last update
 each time an update is performed, a log is written with the latest updates performed.
@@ -88,7 +86,6 @@ It is possible to manage the maintenance of the Arch Linux system by cleaning Ca
 ### Package Installation
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome"
 
-![Screenshot from 2022-08-06 23-30-09](https://user-images.githubusercontent.com/103053714/183267894-a50fc630-0440-4e12-8198-5e93b4985629.png)
 
 
 
