@@ -42,6 +42,8 @@ Archmain is compatible with the following terminals:
 * pacman-contrib
 * downgrade
 * reflector
+* otf-font-awesome | 6.1.2-1 Free
+
 
 ## GUI
 
