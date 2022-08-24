@@ -118,7 +118,9 @@ The manual and automatic scans have different priorities, the automatic one work
  program has asked for disk io for a defined grace period. The impact of idle io 
  processes on normal system activity should be zero. This scheduling class does not take a priority argument. 
 
+False Positives can happen if there has been an interruption or any error that leads to the script not being able to read the log with the scan result, we recommend that you retry the scan or check the log, if the log has virus value zero is a false positive.
 
+Freshclam, ClamAV updates are automatic.
 
 
 ## Install
