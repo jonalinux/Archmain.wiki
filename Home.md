@@ -86,7 +86,19 @@ It is possible to manage the maintenance of the Arch Linux system by cleaning Ca
 ### Package Installation
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome"
 
+### ClamAV
+![Screenshot from 2022-08-24 21-03-39](https://user-images.githubusercontent.com/103053714/186514696-166d7cb8-4a9f-49ac-8ff7-a7278af6192f.png)
 
+Added settings for the Archmain script with ClamAV, this novelty does not impose a dependency it will be possible to enable or disable this feature.
+
+How does it work
+If you have not installed ClamAV the script at every system start will notice this and will close itself until the next start where it will check again if clamav is installed in the system.
+
+If ClamAV is already installed in the system, but you want to use your own configuration as a script created by you for example, just set 000 in the Av Set Check option to keep the configuration disabled in Archmain, this option is default to the first one installation.
+
+If you have installed ClamAV and want to use the daily scan script with Archmain, just enter a time in AV Set Check for example 18 which corresponds to 18:00, in this way the script will be enabled immediately, note that if you have installed ClamAV after Archmain it will be necessary to reboot the machine to relaunch the script which, not having found ClamAV before, closed automatically.
+
+Set the directory that ClamAV has to scan at the specified time, note that if you have set 18 or 18:00, it will be scanned between 18:00 and 18:59 this depends on what minute the script acquired the information .
 
 
 ## Install
