@@ -57,40 +57,20 @@ Archmain is compatible with the following terminals:
 
 ## GUI
 
+### Console
+The area of the list where information about available updates is loaded, other miscellaneous status information is also provided. The console area is only for reading output, so it is not possible to interact in writing.
 
-### Graphics console
-The area of the list where information about available updates is loaded, other miscellaneous status information is also provided. The console area is only for reading output, therefore it is not possible to interact in writing.
+## Status
+Manually checking for updates and system status information.
 
-### System Info
-information on some system data such as the current kernel version, the number of packages installed, the RAM memory in use, the disk space in use, the amount of cache, the presence of orphaned packages, etc.
+## Various services
+Various services such as cleaning home caches, installed packages, and removing orphaned packages.
 
-### Settings
-Some settings such as the Delay option: it is possible to set a delay in minutes for checking for updates and notifying them, the standard value is 60 minutes.
-
-### Buttons Install
-It is possible to install All updates via the Install button, or only packages via Pacman without AUR via the Exclude AUR button.
-
-### Mirrorlist
-it is possible to update the list of mirrors through the mirrorlist button.
-
+## Rank server mirrors
+load the list of servers in order of network speed.
 
 ### Reflector
 Update the list of mirrors using the reflector option by entering the country in the appropriate field. Select the HTTP / HTTPS mirrors synchronized in the last 12 hours and located according to the chosen country and overwrite the /etc/pacman.d/mirrorlist file with the results.
-
-
-### Check now
-it is possible to manually check for new updates through the check now button.
-
-### Rollback
-It is possible to rollback every single package by typing the name in the rollback form, the list of possible choices between local and official ones will be loaded from the Arch Linux archive server.
-
-
-### last update
-each time an update is performed, a log is written with the latest updates performed.
-
-
-### Clear Buttons
-It is possible to manage the maintenance of the Arch Linux system by cleaning Cache and orphaned Packages.
 
 
 ### Package Installation
