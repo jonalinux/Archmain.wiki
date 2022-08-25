@@ -90,8 +90,12 @@ The [Arch Linux Archive](https://wiki.archlinux.org/title/Arch_Linux_Archive) is
 ### Last Installed Updates
 use this to see the latest Aur or pacman updates in the console to fix any rollbacks
 
-### Package Installation
-It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome"
+### Exclude AUR Updates
+use this option to upgrade by installing pacman updates only and excluding AUR, when the user wants to manually build their AUR packages.
+
+
+### Install or Remove AUR & Pacman packages 
+It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome", or remove any package, the prefix option has been implemented to have the possibility to manage any way of installing and removing packages.
 
 ### ClamAV
 ![Screenshot from 2022-08-24 21-03-39](https://user-images.githubusercontent.com/103053714/186514696-166d7cb8-4a9f-49ac-8ff7-a7278af6192f.png)
