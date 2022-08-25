@@ -13,7 +13,10 @@ Archmain is a python application for controlling all important functions of the 
 
 The main control script (data.sh) is written in bash, and at startup by default it checks for updates every hour, this setting is customizable from the python interface (Archmain.py). In addition to checking for possible AUR and pacman updates, the script checks for updates of the application itself, updates that from version 225 are installed without cloning everything again, but with a simple click from the notification. It also checks Which terminal you are using and if it has changed in the meantime.
 
-https://user-images.githubusercontent.com/103053714/186715425-7784fba3-d500-461e-ad45-29abaf39923b.mp4
+### video example update version
+https://user-images.githubusercontent.com/103053714/186715571-be994ee1-8171-466f-9883-b83b07bdb8de.mp4
+
+
 
 From version 224 it is possible to implement ClamAV management via python interface, it is possible to configure this function, read the ClamAV chapter.
 
