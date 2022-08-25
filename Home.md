@@ -23,20 +23,23 @@ It is also possible to check the list of the latest updates performed to make a 
 
 
 ## Compatible terminals
+
 Archmain is compatible with the following terminals:
 
-gnome-terminal
-konsole
-xfce4-terminal
-kgx
-lxterminal
-alacritty
-mate-terminal
-deepin-terminal
-qterminal
-terminator
-tilix
-xterm
+* gnome-terminal
+* konsole
+* xfce4-terminal
+* kgx
+* lxterminal
+* alacritty
+* mate-terminal
+* deepin-terminal
+* qterminal
+* terminator
+* tilix
+* xterm
+
+
 
 ## Dependences
 
