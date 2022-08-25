@@ -25,18 +25,18 @@ It is also possible to check the list of the latest updates performed to make a 
 ## Compatible terminals
 Archmain is compatible with the following terminals:
 
-* T1 = "gnome-terminal"
-* T2 = "konsole"
-* T3 = "xfce4-terminal"
-* T4 = "kgx"
-* T5 = "lxterminal"
-* T6 = "alacritty"
-* T7 = "mate-terminal"
-* T8 = "deepin-terminal"
-* T9 = "qterminal"
-* T10 = "terminator"
-* T11 = "tilix"
-* T12 = "xterm"
+gnome-terminal
+konsole
+xfce4-terminal
+kgx
+lxterminal
+alacritty
+mate-terminal
+deepin-terminal
+qterminal
+terminator
+tilix
+xterm
 
 ## Dependences
 
@@ -49,7 +49,7 @@ Archmain is compatible with the following terminals:
 * pacman-contrib
 * downgrade
 * reflector
-* otf-font-awesome | 6.1.2-1 Free
+* otf-font-awesome Free
 
 
 ## GUI
