@@ -72,6 +72,14 @@ load the list of servers in order of network speed.
 ### Reflector
 Update the list of mirrors using the reflector option by entering the country in the appropriate field. Select the HTTP / HTTPS mirrors synchronized in the last 12 hours and located according to the chosen country and overwrite the /etc/pacman.d/mirrorlist file with the results.
 
+### Rollback 
+It is based on the Downgrade script enter the package name in the field and roll back through the local cache or Arch linux Archive.
+
+downgrade — A Bash script to downgrade one (or multiple) packages, by using the pacman cache or the [Arch Rollback Machine](https://wiki.archlinux.org/title/Arch_Rollback_Machine)
+.
+Arch Linux Archive
+The [Arch Linux Archive](https://wiki.archlinux.org/title/Arch_Linux_Archive) is a daily snapshot of the [official repositories](https://wiki.archlinux.org/title/Official_repositories). It can be used to [install a previous package version](https://wiki.archlinux.org/title/Arch_Linux_Archive#How_to_downgrade_one_package), or [restore the system to an earlier date](https://wiki.archlinux.org/title/Arch_Linux_Archive#How_to_restore_all_packages_to_a_specific_date).
+
 
 ### Package Installation
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome"
