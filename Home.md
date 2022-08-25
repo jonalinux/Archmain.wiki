@@ -13,12 +13,13 @@ Archmain is a python application for controlling all important functions of the 
 
 The main control script (data.sh) is written in bash, and at startup by default it checks for updates every hour, this setting is customizable from the python interface (Archmain.py). In addition to checking for possible AUR and pacman updates, the script checks for updates of the application itself, updates that from version 225 are installed without cloning everything again, but with a simple click from the notification. It also checks Which terminal you are using and if it has changed in the meantime.
 
+From version 224 it is possible to implement ClamAV management via python interface, it is possible to configure this function, read the ClamAV chapter.
 
+Through the application it is possible to install or remove Aur or Pacman packages with one click,
+leaving the compilation and management to Pikaur.
+it is possible to regenerate the mirrorlist, rank mirrors of the servers, and install all updates for Arch Linux which will be notified conveniently by libnotify.
 
-
-
-
-
+It is also possible to check the list of the latest updates performed to make a possible rollback in all simplicity by inserting the package name in the form will open downgrade that will allow you to perform the rollback via the Arch Linux server or via the local cache, other simple functions for maintenance are the possibility to empty these package caches or the home cache or to remove possible orphaned elements.
 
 
 ## Compatible terminals
