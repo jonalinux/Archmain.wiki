@@ -13,7 +13,7 @@ Archmain is a python application for controlling all important functions of the 
 
 The main control script (data.sh) is written in bash, and at startup by default it checks for updates every hour, this setting is customizable from the python interface (Archmain.py). In addition to checking for possible AUR and pacman updates, the script checks for updates of the application itself, updates that from version 225 are installed without cloning everything again, but with a simple click from the notification. It also checks Which terminal you are using and if it has changed in the meantime.
 
-### video example update version
+### Video example update version
 https://user-images.githubusercontent.com/103053714/186715571-be994ee1-8171-466f-9883-b83b07bdb8de.mp4
 
 
