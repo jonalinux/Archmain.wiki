@@ -142,6 +142,10 @@ Freshclam, ClamAV updates are automatic.
 - ./install.sh
 
 
+## Update Version
+Added a script for Archmain updates, it will no longer be necessary to clone each version, just click on the notification of the new version to update in a few seconds.
+
+
 ## Uninstall
 - chmod +x ./uninstall
 - ./uninstall
