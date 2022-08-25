@@ -69,6 +69,13 @@ Various services such as cleaning home caches, installed packages, and removing 
 ### Rank server mirrors
 load the list of servers in order of network speed.
 
+### Set Check Updates
+set a time in minutes to tell the script how often it should check for updates, this standard setting is set to 60 minutes.
+
+### Set Check Delay
+set a time in minutes to tell the script how long it should delay checks and then defer updates since the last notification, the default is 60 minutes.
+
+
 ### Reflector
 Update the list of mirrors using the reflector option by entering the country in the appropriate field. Select the HTTP / HTTPS mirrors synchronized in the last 12 hours and located according to the chosen country and overwrite the /etc/pacman.d/mirrorlist file with the results.
 
@@ -80,6 +87,8 @@ downgrade — A Bash script to downgrade one (or multiple) packages, by using th
 Arch Linux Archive
 The [Arch Linux Archive](https://wiki.archlinux.org/title/Arch_Linux_Archive) is a daily snapshot of the [official repositories](https://wiki.archlinux.org/title/Official_repositories). It can be used to [install a previous package version](https://wiki.archlinux.org/title/Arch_Linux_Archive#How_to_downgrade_one_package), or [restore the system to an earlier date](https://wiki.archlinux.org/title/Arch_Linux_Archive#How_to_restore_all_packages_to_a_specific_date).
 
+### Last Installed Updates
+use this to see the latest Aur or pacman updates in the console to fix any rollbacks
 
 ### Package Installation
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome"
