@@ -60,13 +60,13 @@ Archmain is compatible with the following terminals:
 ### Console
 The area of the list where information about available updates is loaded, other miscellaneous status information is also provided. The console area is only for reading output, so it is not possible to interact in writing.
 
-## Status
+### Status
 Manually checking for updates and system status information.
 
-## Various services
+### Various services
 Various services such as cleaning home caches, installed packages, and removing orphaned packages.
 
-## Rank server mirrors
+### Rank server mirrors
 load the list of servers in order of network speed.
 
 ### Reflector
