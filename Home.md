@@ -57,6 +57,9 @@ Archmain is compatible with the following terminals:
 
 ## GUI
 
+![Screenshot from 2022-08-25 11-50-37](https://user-images.githubusercontent.com/103053714/186695160-01371253-42cb-4281-ae8a-ca644284348b.png)
+
+
 ### Console
 The area of the list where information about available updates is loaded, other miscellaneous status information is also provided. The console area is only for reading output, so it is not possible to interact in writing.
 
