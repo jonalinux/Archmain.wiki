@@ -6,7 +6,6 @@
 **Archmain** - **Archlinux Manager GUI** is an update notification script for the Arch Linux distribution, which allows you to install both Arch packages and AUR packages, and to manage important system settings.
 
 The Gui written in python shows a convenient dashboard for the user, where to check the system status.
-The automatic check at system start is every 60 min.
 
 
 
