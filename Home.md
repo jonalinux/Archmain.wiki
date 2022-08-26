@@ -104,7 +104,7 @@ use this option to upgrade by installing pacman updates only and excluding AUR, 
 
 ### Exclude packages from updates
 It is possible through this package from the AUR and pacman form updates.
-video example https://user-images.githubusercontent.com/103053714/186936326-e1d95be8-64e9-42a4-9aa6-bc5265ad70a8.mp4
+**video example** https://user-images.githubusercontent.com/103053714/186936326-e1d95be8-64e9-42a4-9aa6-bc5265ad70a8.mp4
 
 
 
