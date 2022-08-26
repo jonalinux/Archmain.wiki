@@ -115,6 +115,12 @@ The following pacman operations are extended with AUR capabilities:
 * -Sc / -Scc (build dir/built packages cache clean)
 * -Qu (query upgradeable, -q supported)
 
+Also see pikaur -Sh, -Qh, -Ph and -Gh for pikaur-specific flags.
+
+Pikaur wraps all the pacman options accurately except for -Syu which is being split into -Sy (to refresh package list first) and -Su (to install upgrades after user confirmed the package list or altered it via [M]anual package selection).
+
+
+
 ### ClamAV
 ![Screenshot from 2022-08-24 21-03-39](https://user-images.githubusercontent.com/103053714/186514696-166d7cb8-4a9f-49ac-8ff7-a7278af6192f.png)
 
