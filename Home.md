@@ -105,6 +105,16 @@ use this option to upgrade by installing pacman updates only and excluding AUR, 
 ### Install or Remove AUR & Pacman packages 
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome", or remove any package, the prefix option has been implemented to have the possibility to manage any way of installing and removing packages.
 
+The following pacman operations are extended with AUR capabilities:
+
+* -S (build AUR packages, --needed, --ignore and --noconfirm are supported as in pacman, other args are just bypassed to it)
+*-Sw (build AUR packages but don't install)
+* -Ss (search or list all AUR packages, -q also supported)
+* -Si (package info)
+* -Su / -Syu (sysupgrade)
+* -Sc / -Scc (build dir/built packages cache clean)
+* -Qu (query upgradeable, -q supported)
+
 ### ClamAV
 ![Screenshot from 2022-08-24 21-03-39](https://user-images.githubusercontent.com/103053714/186514696-166d7cb8-4a9f-49ac-8ff7-a7278af6192f.png)
 
