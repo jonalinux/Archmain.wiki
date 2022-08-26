@@ -101,6 +101,8 @@ use this to see the latest Aur or pacman updates in the console to fix any rollb
 ### Exclude AUR Updates
 use this option to upgrade by installing pacman updates only and excluding AUR, when the user wants to manually build their AUR packages.
 
+### Exclude packages from updates
+It is possible through this package from the AUR and pacman form updates.
 
 ### Install or Remove AUR & Pacman packages 
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome", or remove any package, the prefix option has been implemented to have the possibility to manage any way of installing and removing packages.
