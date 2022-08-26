@@ -104,6 +104,9 @@ use this option to upgrade by installing pacman updates only and excluding AUR, 
 
 ### Exclude packages from updates
 It is possible through this package from the AUR and pacman form updates.
+video example https://user-images.githubusercontent.com/103053714/186936326-e1d95be8-64e9-42a4-9aa6-bc5265ad70a8.mp4
+
+
 
 ### Install or Remove AUR & Pacman packages 
 It is possible to install both AUR and Pacman packages by typing in the search form the exact name of the existing package for example "google-chrome", or remove any package, the prefix option has been implemented to have the possibility to manage any way of installing and removing packages.
