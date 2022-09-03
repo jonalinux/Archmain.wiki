@@ -134,7 +134,7 @@ Pikaur wraps all the pacman options accurately except for -Syu which is being sp
 
 Added settings for the Archmain script with ClamAV, this novelty does not impose a dependency it will be possible to enable or disable this feature.
 
-### How does it work
+#### How does it work
 If you have not installed ClamAV the script at every system start will notice this and will close itself until the next start where it will check again if clamav is installed in the system.
 
 
@@ -148,7 +148,7 @@ It is possible to use the manual scan from the button placed in the ClamAV setti
 
 The manual and automatic scans have different priorities, the automatic one works in low mode to allow you not to load the system in use.
 
- The nice levels go from -20 to 19.
+ #### The nice levels go from -20 to 19.
 
  -20 is the lowest nice level, which gives it the highest priority. 
  19 is the highest nice level, which gives it the lowest priority. Just think of the nice level as 
@@ -157,14 +157,15 @@ The manual and automatic scans have different priorities, the automatic one work
 
  The scheduling class. 0 for none, 1 for real time, 2 for best-effort, 3 for idle.
 
- Idle
+ #### Idle
  A program running with idle io priority will only get disk time when no other 
  program has asked for disk io for a defined grace period. The impact of idle io 
  processes on normal system activity should be zero. This scheduling class does not take a priority argument. 
 
-False Positives can happen if there has been an interruption or any error that leads to the script not being able to read the log with the scan result, we recommend that you retry the scan or check the log, if the log has virus value zero is a false positive.
+#### False Positives
+Can happen if there has been an interruption or any error that leads to the script not being able to read the log with the scan result, we recommend that you retry the scan or check the log, if the log has virus value zero is a false positive.
 
-### I have 0 files checked in the log how do I solve?
+#### I have 0 files checked in the log how do I solve?
 If you install ClamAV before setting the daily scan schedule it is necessary to manually freshclam at least once from the terminal otherwise ClamAV will not perform the scan and the log result will be 0 checked file.
 
 
