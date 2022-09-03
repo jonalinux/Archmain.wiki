@@ -163,7 +163,7 @@ The manual and automatic scans have different priorities, the automatic one work
 
 False Positives can happen if there has been an interruption or any error that leads to the script not being able to read the log with the scan result, we recommend that you retry the scan or check the log, if the log has virus value zero is a false positive.
 
-I have 0 files checked in the log how do I solve?
+### I have 0 files checked in the log how do I solve?
 If you install ClamAV before setting the daily scan schedule it is necessary to manually freshclam at least once from the terminal otherwise ClamAV will not perform the scan and the log result will be 0 checked file.
 
 
