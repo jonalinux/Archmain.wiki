@@ -134,8 +134,9 @@ Pikaur wraps all the pacman options accurately except for -Syu which is being sp
 
 Added settings for the Archmain script with ClamAV, this novelty does not impose a dependency it will be possible to enable or disable this feature.
 
-How does it work
+### How does it work
 If you have not installed ClamAV the script at every system start will notice this and will close itself until the next start where it will check again if clamav is installed in the system.
+
 
 If ClamAV is already installed in the system, but you want to use your own configuration as a script created by you for example, just set 000 in the Av Set Check option to keep the configuration disabled in Archmain, this option is default to the first one installation.
 
