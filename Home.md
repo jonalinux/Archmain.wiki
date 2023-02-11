@@ -26,7 +26,8 @@ All dependencies are verified and installed by the installation script install.s
 * pillow (Python package)
 
 
-Configuration
+## Configuration
+
 The following steps are performed in the code to set up the configuration:
 
 The script checks if base-devel is installed and installs it if it is not.
