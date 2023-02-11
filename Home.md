@@ -17,8 +17,11 @@ Getting Started with the Arch Linux Package Manager GUI, you will need to have a
 Once these requirements are met, simply clone the repository and run the script using Python. The GUI will launch and you can start using it to manage your packages.
 
 ### Using the GUI 
-The GUI is simple to use and provides a straightforward way to perform common package management tasks. To install a package, simply enter the name of the package in the text box and press the "Install" button. To remove a package, enter the name of the package in the text box and press the "Remove" button. To update all installed packages, press the "Update" button. To clear the cache of packages, press the "Clear" button. The current size of the cache of packages is displayed in a label at the bottom of the interface.
+The GUI is simple to use and provides an easy way to perform common package management tasks. To install a package, just enter the name of the package in the text box and press the button for the option you want to use, the options are: search, install, remove, ignore during an upgrade, downgrade from the remote server archlinux or from caches if available.
 
+it is possible to consult the console for updates, the processes for system consumption, the logs of the management of the updated and installed packages, and the system logs.
+
+Maintenance cleaning is available via the bottom of the window, it is possible to delete the home cache, empty the trash, clean the cache of unused packages, the AURhelper packages and remove any orphaned packages
 
 ### Contributing
 If you would like to contribute to this project, please fork the repository and submit a pull request with your changes. Your contributions are greatly appreciated! 
