@@ -21,6 +21,7 @@ All dependencies are verified and installed by the installation script install.s
 * wget
 * syslog-ng
 * base-devel
+* pikaur
 * psutil (Python package)
 * customtkinter (Python package)
 * pillow (Python package)
