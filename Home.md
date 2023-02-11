@@ -21,7 +21,7 @@ The GUI is simple to use and provides an easy way to perform common package mana
 
 it is possible to consult the console for updates, the processes for system consumption, the logs of the management of the updated and installed packages, and the system logs.
 
-Maintenance cleaning is available via the bottom of the window, it is possible to delete the home cache, empty the trash, clean the cache of unused packages, the AURhelper packages and remove any orphaned packages
+Maintenance cleaning is available via the bottom of the window, it is possible to delete the home cache, empty the trash, clean the cache of unused packages, the AURhelper packages and remove any orphaned packages, update the mirrorlists and view the list of servers.
 
 ### Contributing
 If you would like to contribute to this project, please fork the repository and submit a pull request with your changes. Your contributions are greatly appreciated! 
