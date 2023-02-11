@@ -37,4 +37,4 @@ The script installs the required Python packages.
 The script sets up the configuration by creating a .config/archmain directory in the user's home directory and copying all necessary files to it.
 The script creates two desktop files for checkupdates and archmain in the appropriate directories.
 The script makes all necessary files executable.
-The script enables and starts the syslog-ng@default.service.
+The script enables and starts the syslog-ng service.
