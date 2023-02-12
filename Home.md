@@ -86,6 +86,21 @@ The installation script will automatically set up the configuration and create t
 
 The configuration directory is located at `~/.config/archmain/`.
 
+## Compatible terminals
+    "gnome-terminal",
+    "konsole",
+    "xfce4-terminal",
+    "kgx",
+    "lxterminal",
+    "mate-terminal",
+    "deepin-terminal",
+    "qterminal",
+    "terminator",
+    "tilix",
+    "terminology",
+    "xterm",
+    "sakura"
+
 The following steps are performed in the code to set up the configuration:
 
 The script checks if base-devel is installed and installs it if it is not.
