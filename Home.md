@@ -113,4 +113,4 @@ The script makes all necessary files executable.
 The script enables and starts the syslog-ng service.
 
 ## syslog TAB
-If the syslog table is empty, run the command 'sudo chmod +r /var/log/everything.log' to allow reading of the log file.
+If the syslog table is empty, run the command `sudo chmod +r /var/log/everything.log` to allow reading of the log file.
