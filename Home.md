@@ -49,6 +49,8 @@ All dependencies are verified and installed by the installation script install.s
 * customtkinter (Python package)
 * pillow (Python package)
 
+![sss](https://user-images.githubusercontent.com/103053714/218286333-cd8b6fce-6cf1-4318-a2e4-c7f0a12e1bb6.png)
+
 there are three ways to approach the installation: one from the terminal by cloning from the repository, and two others by downloading the archives from the github page, in this case from the master or from the release.
 
 ### from the terminal
