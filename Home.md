@@ -120,5 +120,5 @@ The script enables and starts the syslog-ng service.
 ## syslog TAB
 
 ![image](https://user-images.githubusercontent.com/103053714/218288924-52b6924f-bd47-4637-b2a5-9f11e2b92dc7.png)
-
-If the syslog table is empty, run the command `sudo chmod +r /var/log/everything.log` to allow reading of the log file.
+echo 'To activate the syslog tab, you need to press the syslog button below to change the permissions, allowing for reading. Be aware that this will only activate reading for one session at a time for your security.'" + "
+![Screenshot from 2023-02-12 03-30-06](https://user-images.githubusercontent.com/103053714/218291721-6fdc2bcf-d3a1-47a9-9bb6-e2cf2c80f268.png)
