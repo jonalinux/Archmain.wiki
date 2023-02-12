@@ -61,7 +61,7 @@ there are three ways to approach the installation: one from the terminal by clon
 - `chmod +x *`
 - `./install.sh`
 - `reboot`
-- `sudo chmod +r /var/log/everything.log`
+
 
 ### from the Master
 
@@ -70,7 +70,7 @@ there are three ways to approach the installation: one from the terminal by clon
 - `chmod +x *`
 - `./install.sh`
 - `reboot`
-- `sudo chmod +r /var/log/everything.log`
+
 
 ### from the Release
 
@@ -79,7 +79,7 @@ there are three ways to approach the installation: one from the terminal by clon
 - `chmod +x *`
 - `./install.sh`
 - `reboot`
-- `sudo chmod +r /var/log/everything.log`
+
 
 
 
