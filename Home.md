@@ -60,6 +60,20 @@ there are three ways to approach the installation: one from the terminal by clon
 - `chmod +x *`
 - `./install.sh`
 
+### from the Master
+
+- Download archive from the master
+- `cd Archmain-main`
+- `chmod +x *`
+- `./install.sh`
+
+### from the Release
+
+- Download archive from the release
+- `cd Archmain-XXX` (put number of release)
+- `chmod +x *`
+- `./install.sh`
+
 
 
 
