@@ -59,8 +59,8 @@ there are three ways to approach the installation: one from the terminal by clon
 - `cd archmain`
 - `chmod +x *`
 - `./install.sh`
-- `sudo chmod +r /var/log/everything.log`
 - `reboot`
+- `sudo chmod +r /var/log/everything.log`
 
 ### from the Master
 
@@ -68,8 +68,8 @@ there are three ways to approach the installation: one from the terminal by clon
 - `cd Archmain-main`
 - `chmod +x *`
 - `./install.sh`
-- `sudo chmod +r /var/log/everything.log`
 - `reboot`
+- `sudo chmod +r /var/log/everything.log`
 
 ### from the Release
 
@@ -77,9 +77,8 @@ there are three ways to approach the installation: one from the terminal by clon
 - `cd Archmain-XXX` (put number of release)
 - `chmod +x *`
 - `./install.sh`
-- `sudo chmod +r /var/log/everything.log`
 - `reboot`
-
+- `sudo chmod +r /var/log/everything.log`
 
 
 
