@@ -27,6 +27,15 @@ Maintenance cleaning is available via the bottom of the window, it is possible t
 ### Contributing
 If you would like to contribute to this project, please fork the repository and submit a pull request with your changes. Your contributions are greatly appreciated! 
 
+# Tools
+## List of tools used by the software.
+
+- [Pikaur](https://github.com/actionless/pikaur)
+- [Downgrade](https://github.com/archlinux-downgrade/downgrade)
+- [Reflector](https://xyne.dev/projects/reflector/)
+- [Pacman Contrib](https://gitlab.archlinux.org/pacman/pacman-contrib)
+- [Syslog-ng](https://github.com/syslog-ng/syslog-ng)
+
 
 # Installation
 
