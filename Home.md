@@ -119,7 +119,7 @@ The script makes all necessary files executable.
 The script enables and starts the syslog-ng service.
 
 ## syslog TAB 
-### [May use more system resources]
+- [May use more system resources]
 
 ![image](https://user-images.githubusercontent.com/103053714/218288924-52b6924f-bd47-4637-b2a5-9f11e2b92dc7.png)
 
