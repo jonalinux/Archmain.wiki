@@ -49,6 +49,18 @@ All dependencies are verified and installed by the installation script install.s
 * customtkinter (Python package)
 * pillow (Python package)
 
+there are three ways to approach the installation: one from the terminal by cloning from the repository, and two others by downloading the archives from the github page, in this case from the master or from the release.
+
+### from the terminal
+
+`git clone https://github.com/jonathansanfilippo/archmain.git`
+`cd archmain`
+`chmod +x *`
+`./install.sh`
+
+
+
+
 
 ## Configuration
 
