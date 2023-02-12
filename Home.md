@@ -53,10 +53,10 @@ there are three ways to approach the installation: one from the terminal by clon
 
 ### from the terminal
 
-`git clone https://github.com/jonathansanfilippo/archmain.git`
-`cd archmain`
-`chmod +x *`
-`./install.sh`
+- `git clone https://github.com/jonathansanfilippo/archmain.git`
+- `cd archmain`
+- `chmod +x *`
+- `./install.sh`
 
 
 
