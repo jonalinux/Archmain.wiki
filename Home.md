@@ -36,6 +36,12 @@ If you would like to contribute to this project, please fork the repository and 
 - [Pacman Contrib](https://gitlab.archlinux.org/pacman/pacman-contrib)
 - [Syslog-ng](https://github.com/syslog-ng/syslog-ng)
 
+## Flags
+- Instead of trying to be smarter than pacman (by using `--nodeps` `--force` `--ask` `--noconfirm` and so) it just interactively tells pacman what to do. If pacman asks some unexpected question, the user will be just able to answer it manually.
+
+- ![image](https://user-images.githubusercontent.com/103053714/218345098-8e6f7d5b-e837-472e-a623-eaaae4ffb577.png)
+
+
 
 # Installation
 
