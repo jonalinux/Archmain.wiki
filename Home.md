@@ -127,6 +127,9 @@ The configuration directory is located at `~/.config/archmain/`.
     "xterm",
     "sakura"
 
+![image](https://user-images.githubusercontent.com/103053714/218628443-3099b2dd-1426-42d7-8861-52edaa30449e.png)
+
+
 The following steps are performed in the code to set up the configuration:
 
 The script checks if base-devel is installed and installs it if it is not.
