@@ -104,7 +104,9 @@ there are three ways to approach the installation: one from the terminal by clon
 
 ###  Easy update
 - Easy install or automatic check for previous version
-- ![image](https://user-images.githubusercontent.com/103053714/218863383-dd385f14-284a-4d48-86b7-3ce2a8764eba.png)
+
+- ![image](https://user-images.githubusercontent.com/103053714/218863928-81aac46e-54bb-4b50-ab1b-d592f1aa3ac0.png)
+
 
 
 
