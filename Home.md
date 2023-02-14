@@ -102,7 +102,8 @@ there are three ways to approach the installation: one from the terminal by clon
 - `./install.sh`
 - `reboot` --- important!
 
-### easy install or automatic check for previous version
+###  Easy update
+- Easy install or automatic check for previous version
 - ![image](https://user-images.githubusercontent.com/103053714/218863383-dd385f14-284a-4d48-86b7-3ce2a8764eba.png)
 
 
