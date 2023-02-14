@@ -38,6 +38,7 @@ If you would like to contribute to this project, please fork the repository and 
 
 ## db.lck
 - Check for the presence of the db.lck file.
+- ![image](https://user-images.githubusercontent.com/103053714/218807336-227d5c98-7c0f-466b-8689-96286240d105.png)
 - The db.lck file may remain in the system if a program did not close the database correctly or did not release the database lock. This could occur if the program was interrupted or terminated abnormally, for example due to a system crash or forced shutdown. In some cases, it may be necessary to manually delete the db.lck file to unlock the database and allow other programs to access it.
 
 ## Flags
