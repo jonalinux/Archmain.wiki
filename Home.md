@@ -60,6 +60,7 @@ All dependencies are verified and installed by the installation script install.s
 * syslog-ng
 * base-devel
 * pikaur
+* python-pyqt5
 * psutil (Python package)
 * customtkinter (Python package)
 * pillow (Python package)
