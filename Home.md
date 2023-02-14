@@ -37,6 +37,7 @@ If you would like to contribute to this project, please fork the repository and 
 - [Syslog-ng](https://github.com/syslog-ng/syslog-ng)
 
 ## db.lck
+- Check for the presence of the db.lck file.
 - The db.lck file may remain in the system if a program did not close the database correctly or did not release the database lock. This could occur if the program was interrupted or terminated abnormally, for example due to a system crash or forced shutdown. In some cases, it may be necessary to manually delete the db.lck file to unlock the database and allow other programs to access it.
 
 ## Flags
