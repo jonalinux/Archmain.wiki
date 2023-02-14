@@ -40,6 +40,8 @@ If you would like to contribute to this project, please fork the repository and 
 - `--nodeps` `--force` `--ask` `--noconfirm` 
 - ![image](https://user-images.githubusercontent.com/103053714/218345098-8e6f7d5b-e837-472e-a623-eaaae4ffb577.png)
 
+## Low memory
+- ![image](https://user-images.githubusercontent.com/103053714/218616025-0f0979e2-9d9d-4362-8a76-494b94c8faec.png)
 
 
 # Installation
