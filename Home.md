@@ -5,7 +5,7 @@
 
 The GUI is built using Python and the Tkinter library, and is designed to be simple and intuitive to use. The interface includes buttons for installing, removing, updating, and clearing the cache of packages. Additionally, the interface includes a label that displays the current size of the cache of packages.
 
-![image](https://user-images.githubusercontent.com/103053714/219556017-f5c58812-e27b-441e-b5ff-03925f7c9350.png)
+![image](https://user-images.githubusercontent.com/103053714/219884772-83eef7fd-07f0-473e-8174-cfa0b84d10a3.png)
 
 
 The GUI uses the pikaur package manager, which is a popular AUR helper for Arch Linux. The pikaur command-line utility is used to perform the various package management tasks, and the output of these commands is displayed in a terminal window within the GUI.
