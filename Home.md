@@ -1,5 +1,6 @@
 
-
+# Warning 
+## Archmain is a tool written for pure Arch, it is not recommended to use it on derivatives like EOS and Manjaro or other derivatives, although it can work the derivatives may have mutated configurations.
 
 # Description
 
